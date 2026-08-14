@@ -14,13 +14,13 @@
 
 <br><br>
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=020617&color=00E5FF"/>
+<a href="https://github.com/mahyarplaygoo">
+<img src="https://img.shields.io/github/followers/mahyarplaygoo?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=020617&color=00E5FF"/>
 </a>
-<a href="https://github.com/YOUR_USERNAME?tab=repositories">
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&logo=github&label=STARS&labelColor=020617&color=7C3AED"/>
+<a href="https://github.com/mahyarplaygoo?tab=repositories">
+<img src="https://img.shields.io/github/stars/mahyarplaygoo?style=for-the-badge&logo=github&label=STARS&labelColor=020617&color=7C3AED"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=EC4899&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=mahyarplaygoo&style=for-the-badge&color=EC4899&label=PROFILE+VIEWS"/>
 
 <br><br>
 
@@ -68,7 +68,7 @@
 
 </div>
 
-<img align="right" width="360" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF"/>
+<img align="right" width="360" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahyarplaygoo&layout=donut&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF"/>
 
 ```yaml
 developer:
@@ -268,7 +268,7 @@ mindset:
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME/YalrGuild">
+<a href="https://github.com/mahyarplaygoo/YalrGuild">
 <img src="https://img.shields.io/badge/%E2%9A%A1%20EXPLORE%20YALRGUILD-00E5FF?style=for-the-badge&labelColor=020617"/>
 </a>
 
@@ -280,8 +280,8 @@ mindset:
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME/YalrGuild">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YalrGuild&theme=tokyonight&hide_border=true&bg_color=020617"/>
+<a href="https://github.com/mahyarplaygoo/YalrGuild">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mahyarplaygoo&repo=YalrGuild&theme=tokyonight&hide_border=true&bg_color=020617"/>
 </a>
 
 <br><br>
@@ -296,13 +296,13 @@ mindset:
 
 <div align="center">
 
-<img height="200" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=7C3AED&text_color=FFFFFF"/>
+<img height="200" src="https://github-readme-stats.vercel.app/api?username=mahyarplaygoo&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=7C3AED&text_color=FFFFFF"/>
 
-<img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&text_color=FFFFFF"/>
+<img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahyarplaygoo&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&text_color=FFFFFF"/>
 
 <br><br>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahyarplaygoo&theme=tokyonight"/>
 
 </div>
 
@@ -312,7 +312,7 @@ mindset:
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=020617&ring=00E5FF&fire=EC4899&currStreakLabel=00E5FF&sideLabels=FFFFFF"/>
+<img src="https://streak-stats.demolab.com?user=mahyarplaygoo&theme=tokyonight&hide_border=true&background=020617&ring=00E5FF&fire=EC4899&currStreakLabel=00E5FF&sideLabels=FFFFFF"/>
 
 <br><br>
 
@@ -326,7 +326,7 @@ mindset:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=020617&color=00E5FF&line=7C3AED&point=EC4899&area=true&hide_border=true&custom_title=MAHYAR%20-%20CONTRIBUTION%20MATRIX"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mahyarplaygoo&bg_color=020617&color=00E5FF&line=7C3AED&point=EC4899&area=true&hide_border=true&custom_title=MAHYAR%20-%20CONTRIBUTION%20MATRIX"/>
 
 </div>
 
@@ -336,7 +336,7 @@ mindset:
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/mahyarplaygoo/mahyarplaygoo/output/github-contribution-grid-snake-dark.svg"/>
 
 <br><br>
 
@@ -485,7 +485,7 @@ while True:
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/mahyarplaygoo">
 <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -499,7 +499,7 @@ while True:
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=mahyarplaygoo&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS"/>
 
 </div>
 
