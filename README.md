@@ -6,6 +6,4 @@
 
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=mahyarplaygoo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&rank_icon=github" /><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahyarplaygoo&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" /><br/><img src="https://komarev.com/ghpvc/?username=mahyarplaygoo&style=flat-square&color=00f7ff&label=PROFILE+VIEWS" /><br/><br/>
 
-Less talk, more code.
-
 </div>
