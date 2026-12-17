@@ -4,6 +4,6 @@
 
 <img src="https://skillicons.dev/icons?i=js,python,react,nextjs,tailwind,mysql,mongodb,nodejs,html,css,git,github,vscode&perline=7" /><br/>📊 GitHub Stats
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=mahyarplaygoo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" /><img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" /><br/><img src="https://komarev.com/ghpvc/?username=mahyarplaygoo&style=for-the-badge&color=00f7ff&label=PROFILE+VIEWS" /><br/>⚡ Keep Learning | Keep Building | Keep Growing
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=mahyarplaygoo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" /><img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahyarplaygoo&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" /><br/><img src="https://komarev.com/ghpvc/?username=mahyarplaygoo&style=for-the-badge&color=00f7ff&label=PROFILE+VIEWS" /><br/>⚡ Keep Learning | Keep Building | Keep Growing
 
 </div>
